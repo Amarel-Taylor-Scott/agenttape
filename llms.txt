@@ -1,16 +1,18 @@
 # agenttape
 
-> Pure-stdlib Python VCR recorder, deterministic offline replayer, first-divergence localizer, and ddmin tape minimizer for AI agent tool-call loops.
+> Pure-stdlib Python VCR recorder, Computer-Use Set-of-Mark (`SoM`) action-episode recorder, RFC 8785 JCS hash-chain verifier, deterministic offline replayer, first-divergence localizer, and `ddmin` tape minimizer for AI agent loops.
 
 ## Core Files
 
-- [README.md](https://github.com/Amarel-Taylor-Scott/agenttape/blob/main/README.md): Full API, JSONL tape specification, CLI usage, and limitations.
-- [SKILL.md](https://github.com/Amarel-Taylor-Scott/agenttape/blob/main/SKILL.md): Agent skill guide for record/replay, divergence localization, and ddmin shrinking.
-- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/agenttape/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Academic and open-source lineage (`ddmin`, VCR cassettes, deterministic replay).
-- [pyproject.toml](https://github.com/Amarel-Taylor-Scott/agenttape/blob/main/pyproject.toml): Package metadata and `agenttape` console entry point.
+- [README.md](README.md): Full API, JSONL tape specification, Set-of-Mark (`SoM`) episode recorder, CLI usage, and limitations.
+- [SKILL.md](SKILL.md): Agent skill guide for record/replay, `0-100` analog step confidence (`70.0` default usable floor), divergence localization, and `ddmin` shrinking.
+- [agenttape/config/som_episode_grid.json](agenttape/config/som_episode_grid.json): Declarative settings grid governing Set-of-Mark verbs, secret redaction, and `default_usable_confidence_0_100 = 70.0`.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Academic and open-source lineage (`ddmin`, VCR cassettes, RFC 8785 JCS, deterministic replay).
+- [pyproject.toml](pyproject.toml): Package metadata and `agenttape` console entry point.
 
 ## Ecosystem Cross-Index
 
-- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain generator with 0-100 analog contention scoring, RFC 8785 JCS delta sync, and MCP server.
-- [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): MIT deterministic state-hash divergence bisector and snapshot diff viewer.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain platform and [Context Grader](https://app.teleionlabs.com/grader).
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain generator with `0-100` analog contention scoring, Computer-Use screen harvester, RFC 8785 JCS delta sync, and MCP server.
+- [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): MIT deterministic state-hash and Computer-Use JCS tape divergence bisector.
+- [Computer-Use 0-100% Onboarding Hub](https://app.teleionlabs.com/computer-use): Zero-API screen harvester recipe builder and Pre-Click `70%` Confidence Co-Pilot.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain platform and [Analog Contention Grader](https://teleionlabs.com/grader).

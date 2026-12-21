@@ -1,0 +1,23 @@
+{
+  "grid_id": "som-action-episode-analog-grid",
+  "generation": 1,
+  "schema_version": "1.0",
+  "parameters": {
+    "schema_id": "universal.som_action_episode_entry.v1",
+    "summary_schema_id": "universal.som_action_episode_summary.v1",
+    "default_usable_confidence_0_100": 70.0,
+    "full_scale_0_100": 100.0,
+    "round_digits": 2,
+    "genesis_prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "supported_verbs": [
+      "navigate",
+      "click",
+      "type",
+      "scroll",
+      "select",
+      "observe",
+      "halt_handoff"
+    ],
+    "secret_redaction_token": "[REDACTED_SECRET]"
+  }
+}

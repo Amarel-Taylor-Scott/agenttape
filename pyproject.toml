@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agenttape"
-version = "0.1.0"
-description = "VCR + delta-debugger for agent tool-call loops: record every tool call to a JSONL tape, replay it offline with tools stubbed out, pinpoint the first divergence between two runs, and ddmin-minimize a failing tape to the smallest subsequence that still fails. Pure stdlib, zero dependencies."
+version = "0.2.0"
+description = "VCR + delta-debugger for agent tool-call and Computer-Use Set-of-Mark (SoM) action episodes: JSONL recording, offline replay, first divergence, ddmin shrinking, 0-100 analog confidence scoring, and RFC 8785 JCS hash chains. Pure stdlib."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "Amarel Taylor Scott" }]
-keywords = ["agents", "llm", "tool-calls", "record-replay", "vcr", "cassette",
-            "delta-debugging", "ddmin", "divergence", "deterministic", "testing", "debugging"]
+keywords = ["agents", "llm", "tool-calls", "computer-use", "set-of-mark", "jcs",
+            "record-replay", "vcr", "delta-debugging", "ddmin", "deterministic", "org-brain"]
 dependencies = []
 
 [project.scripts]
@@ -22,3 +22,6 @@ dev = ["pytest"]
 
 [tool.setuptools]
 packages = ["agenttape"]
+
+[tool.setuptools.package-data]
+agenttape = ["config/*.json"]

@@ -45,7 +45,7 @@ class TestTape(unittest.TestCase):
 
     def test_save_load_roundtrip_unicode_nested_null(self):
         tape = Tape()
-        tape.append(Entry.value(0, "write", {"text": "naïve — 中文",
+        tape.append(Entry.value(0, "write", {"text": "naïve / 中文",
                                              "nested": {"a": [1, {"b": None}]}},
                                 {"ok": True, "note": None}))
         tape.append(Entry.error(1, "fetch", {"url": None}, "KeyError",
@@ -61,7 +61,7 @@ class TestTape(unittest.TestCase):
             for line in lines:
                 self.assertIsInstance(json.loads(line), dict)
         self.assertEqual(tape, loaded)
-        self.assertEqual(loaded[0].args["text"], "naïve — 中文")
+        self.assertEqual(loaded[0].args["text"], "naïve / 中文")
         self.assertIsNone(loaded[0].outcome["value"]["note"])
         self.assertEqual(loaded[1].meta, {"ts": 1234})
 
