@@ -212,6 +212,13 @@ Honest edges — by design, not roadmap accidents:
   provenance you want), so `validate()` will — intentionally — report seq gaps
   on them.
 
+## Ecosystem and Org Brain Integration
+
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Org Brain workspace generator, `0-100` analog contention engine, RFC 8785 JCS delta-pack sync, and STDIO/HTTP MCP server.
+- **[replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit)** (MIT): Deterministic state-hash divergence bisector and JSON snapshot delta viewer.
+- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with vector search, knowledge graphs, and interactive [Context Grader](https://app.teleionlabs.com/grader).
+- See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and academic citations.
+
 ## License
 
 MIT © 2026 Amarel Taylor Scott
