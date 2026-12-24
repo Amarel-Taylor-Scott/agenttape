@@ -15,4 +15,4 @@
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain generator with `0-100` analog contention scoring, Computer-Use screen harvester, RFC 8785 JCS delta sync, and MCP server.
 - [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): MIT deterministic state-hash and Computer-Use JCS tape divergence bisector.
 - [Computer-Use 0-100% Onboarding Hub](https://app.teleionlabs.com/computer-use): Zero-API screen harvester recipe builder and Pre-Click `70%` Confidence Co-Pilot.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain platform and [Analog Contention Grader](https://teleionlabs.com/grader).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

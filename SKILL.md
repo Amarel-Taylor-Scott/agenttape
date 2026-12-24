@@ -34,7 +34,7 @@ agenttape verify-som cu_episode.jsonl --usable-floor 70 --json
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain workspace generator, `0-100` analog contention engine, Computer-Use screen harvester, and STDIO/HTTP MCP server.
 - [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): MIT deterministic simulation and Computer-Use JCS tape divergence bisector.
 - [Computer-Use 0-100% Onboarding Hub](https://app.teleionlabs.com/computer-use): Zero-API screen harvester recipe builder and Pre-Click `70%` Confidence Co-Pilot.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain with vector search, knowledge graphs, and [Analog Contention Grader](https://teleionlabs.com/grader).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 
 ## Reference Files
 

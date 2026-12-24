@@ -1,0 +1,21 @@
+{"from": "github:Amarel-Taylor-Scott/agenttape", "to": "github:Amarel-Taylor-Scott/agent-trace-scorer", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agenttape", "to": "github:Amarel-Taylor-Scott/agent-trace-validator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agenttape", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agenttape", "to": "github:Amarel-Taylor-Scott/replay-diff-kit", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/README.md#ecosystem-and-org-brain-integration", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/README.md#limitations", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/README.md#quickstart", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/README.md#why", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/SKILL.md", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/__init__.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/__main__.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/cli.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/config/som_episode_grid.json", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/core.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/diverge.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/minimize.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/record.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/replay.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/agenttape/som_episode.py", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agenttape/tests", "to": "github:Amarel-Taylor-Scott/agenttape", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
